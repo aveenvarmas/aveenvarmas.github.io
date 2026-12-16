@@ -13,7 +13,8 @@ a{color:inherit}
 .skip-link{position:absolute;left:1rem;top:-4rem;z-index:99;background:#fff;color:#111;padding:.6rem 1rem;border-radius:999px}
 .skip-link:focus{top:1rem}
 .shell{width:min(1180px,92vw);margin:0 auto}
-.section{padding:7rem 0}
+.section{padding:7rem 0;scroll-margin-top:5.5rem}
+section[id]{scroll-margin-top:5.5rem}
 .section-tight{padding-top:3rem}
 .eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--muted);margin:0 0 1.2rem}
 .eyebrow-light{color:#b9b9bd}
@@ -21,7 +22,7 @@ h2{font-size:clamp(2.2rem,5vw,4rem);line-height:1.02;letter-spacing:-.035em;font
 h3{letter-spacing:-.02em}
 .lede{font-size:1.18rem}
 .section-note{max-width:42rem;color:var(--muted)}
-.site-header{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem clamp(1rem,4vw,2.5rem);mix-blend-mode:difference;color:#fff}
+.site-header{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem clamp(1rem,4vw,2.5rem);color:#fff;background:rgba(10,10,11,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.12)}
 .brand{display:flex;align-items:center;gap:.65rem;text-decoration:none;font-weight:750;white-space:nowrap}
 .brand-mark{display:grid;place-items:center;width:2.2rem;height:2.2rem;border:1px solid #fff;border-radius:50%;font-size:.72rem;letter-spacing:.08em}
 .pill-nav{display:flex;gap:.2rem;padding:.3rem;border:1px solid rgba(255,255,255,.55);border-radius:999px;background:rgba(0,0,0,.25)}
@@ -97,7 +98,7 @@ h3{letter-spacing:-.02em}
 .tile.is-dim{opacity:.16}
 .tile-index{position:absolute;top:.35rem;left:.5rem;font-size:.62rem;font-weight:700;opacity:.6}
 .tile-symbol{font-size:clamp(1.05rem,2vw,1.55rem);font-weight:900;letter-spacing:-.03em}
-.tile-name{font-size:.58rem;line-height:1.15;text-align:center;opacity:.75;font-weight:650}
+.tile-name{font-size:.54rem;max-width:100%;overflow-wrap:anywhere;line-height:1.15;text-align:center;opacity:.75;font-weight:650}
 .skill-preview{position:sticky;top:6rem;background:var(--ink);color:var(--paper);border-radius:20px;padding:2.2rem;min-height:300px}
 .preview-symbol{display:block;font-size:5.5rem;font-weight:900;line-height:1;letter-spacing:-.05em;background:linear-gradient(180deg,#fff,#8a8a92);-webkit-background-clip:text;background-clip:text;color:transparent}
 .skill-preview h3{font-size:1.7rem;margin:1rem 0 .5rem}
